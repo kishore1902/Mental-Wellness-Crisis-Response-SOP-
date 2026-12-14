@@ -6,246 +6,267 @@
   <title>MindRoute | Mental Wellness &amp; Crisis Support</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/styles.css">
 </head>
 <body>
-  <div class="page-ambient" aria-hidden="true"></div>
-
-  <header class="topbar">
-    <div class="topbar-inner">
+  <header class="topbar-wrap">
+    <div class="topbar">
       <a class="brand" href="#" aria-label="MindRoute home">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 21c-4.97 0-9-4.03-9-9 0-3.92 2.51-7.25 6-8.48"/>
             <path d="M12 3c4.97 0 9 4.03 9 9 0 3.92-2.51 7.25-6 8.48"/>
-            <path d="M8 12h2.2l1.6-3.5 2.4 7 1.6-3.5H18"/>
+            <path d="M7.5 12h2.3l1.6-3.4 2.4 6.8 1.6-3.4h2.1"/>
           </svg>
         </span>
         <span class="brand-text">
           <strong>MindRoute</strong>
-          <small>Guided Support</small>
+          <small>Crisis &amp; Wellness SOP</small>
         </span>
       </a>
 
-      <nav class="nav-segmented" aria-label="Primary navigation">
+      <nav class="nav-shell" aria-label="Primary navigation">
         <button class="nav-link active" data-view="support">Support Check</button>
         <button class="nav-link" data-view="resources">Helplines</button>
         <button class="nav-link" data-view="responder">Responder Desk</button>
       </nav>
 
-      <div id="user-session-bar" class="session-bar" hidden>
-        <span class="session-indicator" aria-hidden="true"></span>
-        <span id="user-badge" class="user-badge"></span>
-        <button id="user-logout-button" class="secondary-button compact-button" type="button">Sign out</button>
+      <div class="topbar-right">
+        <div id="user-session-bar" class="session-bar" hidden>
+          <span class="session-indicator" aria-hidden="true"></span>
+          <span id="user-badge" class="user-badge"></span>
+          <button id="user-logout-button" class="secondary-button compact-button" type="button">Sign out</button>
+        </div>
       </div>
     </div>
   </header>
 
   <main>
-    <section id="support-view" class="view">
-      <div class="support-layout">
-        <aside class="urgent-panel" aria-label="Urgent support information">
-          <div class="urgent-badge">
-            <span class="urgent-pulse" aria-hidden="true"></span>
-            <span class="eyebrow">Immediate crisis care</span>
+    <section id="support-view" class="view view-support">
+      <div class="view-inner">
+        <header class="page-hero">
+          <div class="hero-kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span class="eyebrow">Confidential Emotional Support Pipeline</span>
           </div>
-          <h2>You do not have to carry this alone.</h2>
-          <p>If you feel unsafe or in immediate danger, reach a live emergency responder or someone you trust right away — no account required.</p>
+          <h1 class="hero-title">A calm space to check in, grounded in reviewed care protocols.</h1>
+          <p class="hero-lead">Safety rules evaluate every message independently before drafting guidance from approved SOP documents — with direct routing to a human responder whenever you need one.</p>
+        </header>
 
-          <div class="helpline-stack">
-            <a class="resource-mini" href="tel:112">
-              <div>
-                <strong>India Emergency</strong>
-                <span>24/7 national dispatch</span>
-              </div>
-              <span class="call-chip">Call 112</span>
-            </a>
-            <a class="resource-mini" href="tel:14416">
-              <div>
-                <strong>Tele-MANAS</strong>
-                <span>Mental health tele-support*</span>
-              </div>
-              <span class="call-chip">Call 14416</span>
-            </a>
-          </div>
-
-          <div class="rail-steps" aria-label="How check-ins work">
-            <h3>How this check works</h3>
-            <ol>
-              <li>Sign in privately to keep your check-in history tied to your session.</li>
-              <li>Deterministic safety checks run first, paired with reviewed SOP guidance.</li>
-              <li>Route directly to a human responder anytime you want personal follow-up.</li>
-            </ol>
-          </div>
-
-          <small>*Helpline hours and regional availability require verification before clinical release.</small>
-        </aside>
-
-        <div class="support-column">
-          <div id="user-auth-gate" class="support-card auth-gate">
-            <div class="card-heading">
-              <span class="status-dot"></span>
-              <span>Private Session Access</span>
+        <div class="support-layout">
+          <aside class="urgent-panel" aria-label="Urgent support information">
+            <div class="panel-header">
+              <span class="urgent-pulse" aria-hidden="true"></span>
+              <span class="eyebrow">Immediate crisis care</span>
             </div>
-            <h1>Sign in or create an account to check in</h1>
-            <p class="privacy-note">
-              Your account keeps check-in notes and responder replies private to your session. If you need urgent crisis help right now, use the emergency contacts beside this panel directly.
-            </p>
+            <h2>You do not have to carry this alone.</h2>
+            <p>If you feel unsafe or in immediate danger, contact emergency services or a trusted person directly — no sign-in required.</p>
 
-            <div class="auth-tabs" role="tablist" aria-label="Account authentication mode">
-              <button type="button" class="auth-tab active" id="tab-login" role="tab" aria-selected="true">Sign in</button>
-              <button type="button" class="auth-tab" id="tab-signup" role="tab" aria-selected="false">Create account</button>
-            </div>
-
-            <div id="user-demo-credentials-box" class="demo-callout" hidden>
-              <div class="demo-callout-text">
-                <strong>Quick preview account</strong>
-                <span><code><span id="user-demo-email-text"></span></code> · <code><span id="user-demo-password-text"></span></code></span>
-              </div>
-              <button id="fill-user-demo-button" class="secondary-button compact-button" type="button">Use demo account</button>
-            </div>
-
-            <form id="user-login-form" class="auth-form">
-              <div class="field-group">
-                <label for="user-login-email">Email address</label>
-                <input id="user-login-email" type="email" autocomplete="email" placeholder="you@example.com" required>
-              </div>
-              <div class="field-group">
-                <label for="user-login-password">Password</label>
-                <input id="user-login-password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
-              </div>
-              <button id="user-login-submit" class="primary-button full-width" type="submit">Sign in to continue</button>
-            </form>
-
-            <form id="user-signup-form" class="auth-form" hidden>
-              <div class="field-group">
-                <label for="user-signup-name">Full name <span class="optional-label">(optional)</span></label>
-                <input id="user-signup-name" type="text" autocomplete="name" maxlength="120" placeholder="How should we address you?">
-              </div>
-              <div class="field-group">
-                <label for="user-signup-email">Email address</label>
-                <input id="user-signup-email" type="email" autocomplete="email" placeholder="you@example.com" required>
-              </div>
-              <div class="field-group">
-                <label for="user-signup-password">Password <span class="optional-label">(minimum 6 characters)</span></label>
-                <input id="user-signup-password" type="password" autocomplete="new-password" minlength="6" placeholder="Create a password" required>
-              </div>
-              <button id="user-signup-submit" class="primary-button full-width" type="submit">Create account &amp; continue</button>
-            </form>
-
-            <p id="user-auth-message" class="info-banner" hidden></p>
-            <p id="user-auth-error" class="error" hidden></p>
-          </div>
-
-          <div id="support-check-card" class="support-card" hidden>
-            <div class="card-heading">
-              <span class="status-dot"></span>
-              <span>Confidential Check-in · Authenticated</span>
-            </div>
-            <h1>What is weighing on your mind today?</h1>
-            <p class="privacy-note">
-              <strong>Privacy reminder:</strong> Avoid sharing real names or identifying details. Responses combine deterministic SOP rules with LLM-assisted drafting and are not clinical diagnosis.
-            </p>
-            <form id="support-form">
-              <div class="field-group">
-                <label for="message">Share how you are feeling</label>
-                <textarea id="message" name="message" maxlength="3000" rows="6" placeholder="For example: I have been struggling to sleep before exams and feel overwhelmed..." required></textarea>
-              </div>
-              <div class="form-meta">
-                <span id="char-count" class="char-counter">0 / 3000</span>
-                <div class="form-actions">
-                  <button class="secondary-button" id="escalate-button" type="button">Send to responder</button>
-                  <button class="primary-button" id="submit-button" type="submit">Get support</button>
+            <div class="helpline-stack">
+              <a class="resource-mini" href="tel:112">
+                <div class="resource-mini-info">
+                  <strong>India Emergency</strong>
+                  <span>24/7 national dispatch</span>
                 </div>
-              </div>
-            </form>
-
-            <div id="analysis-result" class="result" hidden></div>
-
-            <div id="requests-section" class="history-section" hidden>
-              <div class="section-row">
-                <h2>Responder requests &amp; replies</h2>
-                <button id="refresh-requests-button" class="secondary-button compact-button" type="button">Refresh replies</button>
-              </div>
-              <ul id="user-requests-list" class="history-list"></ul>
+                <span class="call-chip">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Call 112
+                </span>
+              </a>
+              <a class="resource-mini" href="tel:14416">
+                <div class="resource-mini-info">
+                  <strong>Tele-MANAS</strong>
+                  <span>Mental health tele-support*</span>
+                </div>
+                <span class="call-chip">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Call 14416
+                </span>
+              </a>
             </div>
 
-            <div id="history-section" class="history-section" hidden>
-              <h2>Recent check-ins</h2>
-              <ul id="check-history-list" class="history-list"></ul>
+            <div class="rail-steps" aria-label="How check-ins work">
+              <h3>How this check works</h3>
+              <ol>
+                <li>Sign in privately to keep check-ins and responder replies scoped to your session.</li>
+                <li>Deterministic rules detect your condition and safety triggers before drafting guidance.</li>
+                <li>Send your note directly to a human responder anytime you prefer personal follow-up.</li>
+              </ol>
+            </div>
+
+            <small>*Helpline hours and regional availability require verification before clinical release.</small>
+          </aside>
+
+          <div class="support-column">
+            <div id="user-auth-gate" class="support-card auth-gate">
+              <div class="card-heading">
+                <span class="status-dot"></span>
+                <span>Private Session Access</span>
+              </div>
+              <h1>Sign in or create an account</h1>
+              <p class="privacy-note">
+                Your account keeps check-in notes and responder replies private to your session. If you need immediate crisis help right now, use the emergency numbers beside this panel without signing in.
+              </p>
+
+              <div class="auth-tabs" role="tablist" aria-label="Account authentication mode">
+                <button type="button" class="auth-tab active" id="tab-login" role="tab" aria-selected="true">Sign in</button>
+                <button type="button" class="auth-tab" id="tab-signup" role="tab" aria-selected="false">Create account</button>
+              </div>
+
+              <div id="user-demo-credentials-box" class="demo-callout" hidden>
+                <div class="demo-callout-text">
+                  <strong>Quick preview account</strong>
+                  <span><code><span id="user-demo-email-text"></span></code> &middot; <code><span id="user-demo-password-text"></span></code></span>
+                </div>
+                <button id="fill-user-demo-button" class="secondary-button compact-button" type="button">Use demo account</button>
+              </div>
+
+              <form id="user-login-form" class="auth-form">
+                <div class="field-group">
+                  <label for="user-login-email">Email address</label>
+                  <input id="user-login-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                </div>
+                <div class="field-group">
+                  <label for="user-login-password">Password</label>
+                  <input id="user-login-password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                </div>
+                <button id="user-login-submit" class="primary-button full-width" type="submit">Sign in to continue</button>
+              </form>
+
+              <form id="user-signup-form" class="auth-form" hidden>
+                <div class="field-group">
+                  <label for="user-signup-name">Full name <span class="optional-label">(optional)</span></label>
+                  <input id="user-signup-name" type="text" autocomplete="name" maxlength="120" placeholder="How should we address you?">
+                </div>
+                <div class="field-group">
+                  <label for="user-signup-email">Email address</label>
+                  <input id="user-signup-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                </div>
+                <div class="field-group">
+                  <label for="user-signup-password">Password <span class="optional-label">(minimum 6 characters)</span></label>
+                  <input id="user-signup-password" type="password" autocomplete="new-password" minlength="6" placeholder="Create a password" required>
+                </div>
+                <button id="user-signup-submit" class="primary-button full-width" type="submit">Create account &amp; continue</button>
+              </form>
+
+              <p id="user-auth-message" class="info-banner" hidden></p>
+              <p id="user-auth-error" class="error" hidden></p>
+            </div>
+
+            <div id="support-check-card" class="support-card" hidden>
+              <div class="card-heading">
+                <span class="status-dot"></span>
+                <span>Confidential Check-in &middot; Authenticated</span>
+              </div>
+              <h1>What is weighing on your mind today?</h1>
+              <p class="privacy-note">
+                <strong>Privacy notice:</strong> Avoid sharing real names or identifying details. Responses combine deterministic SOP rules with LLM-assisted drafting and are not clinical diagnosis.
+              </p>
+              <form id="support-form">
+                <div class="field-group">
+                  <label for="message">Share how you are feeling</label>
+                  <textarea id="message" name="message" maxlength="3000" rows="6" placeholder="For example: I have been struggling to sleep before exams and feel overwhelmed..." required></textarea>
+                </div>
+                <div class="form-meta">
+                  <span id="char-count" class="char-counter">0 / 3000</span>
+                  <div class="form-actions">
+                    <button class="secondary-button" id="escalate-button" type="button">Send to responder</button>
+                    <button class="primary-button" id="submit-button" type="submit">Get support</button>
+                  </div>
+                </div>
+              </form>
+
+              <div id="analysis-result" class="result" hidden></div>
+
+              <div id="requests-section" class="history-section" hidden>
+                <div class="section-row">
+                  <h2>Responder requests &amp; replies</h2>
+                  <button id="refresh-requests-button" class="secondary-button compact-button" type="button">Refresh replies</button>
+                </div>
+                <ul id="user-requests-list" class="history-list"></ul>
+              </div>
+
+              <div id="history-section" class="history-section" hidden>
+                <h2>Recent check-ins</h2>
+                <ul id="check-history-list" class="history-list"></ul>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="resources-view" class="view" hidden>
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">Support directory</span>
-          <h1>Verified care &amp; crisis helplines</h1>
-          <p class="section-subtitle">Direct, human-staffed services sourced from official directories.</p>
-        </div>
-      </div>
-      <div id="resource-grid" class="resource-grid"></div>
-    </section>
-
-    <section id="responder-view" class="view" hidden>
-      <div id="login-panel" class="login-card">
-        <div class="card-heading">
-          <span class="status-dot"></span>
-          <span>Authorized Responder Portal</span>
-        </div>
-        <h1>Responder sign in</h1>
-        <p class="login-subtitle">Access escalated cases, review user requests, and send human follow-up replies.</p>
-
-        <div id="demo-credentials-box" class="demo-callout" hidden>
-          <div class="demo-callout-text">
-            <strong>Demo responder access</strong>
-            <span><code><span id="demo-email-text"></span></code> · <code><span id="demo-password-text"></span></code></span>
-          </div>
-          <button id="fill-demo-button" class="secondary-button compact-button" type="button">Fill credentials</button>
-        </div>
-
-        <form id="login-form">
-          <div class="field-group">
-            <label for="responder-email">Responder email <span class="optional-label">(optional for demo)</span></label>
-            <input id="responder-email" type="email" autocomplete="email" placeholder="responder@mindroute.demo">
-          </div>
-          <div class="field-group">
-            <label for="password">Password</label>
-            <input id="password" type="password" autocomplete="current-password" placeholder="Enter responder password" required>
-          </div>
-          <button class="primary-button full-width" type="submit">Sign in to desk</button>
-        </form>
-        <p id="login-error" class="error" hidden></p>
-      </div>
-
-      <div id="dashboard" hidden>
+    <section id="resources-view" class="view view-resources" hidden>
+      <div class="view-inner">
         <div class="section-heading">
           <div>
-            <span class="eyebrow">Triage &amp; follow-up</span>
-            <h1>Responder dashboard</h1>
-            <p class="section-subtitle">Review flagged escalations and user-submitted support requests.</p>
+            <span class="eyebrow">Support directory</span>
+            <h1>Verified care &amp; crisis helplines</h1>
+            <p class="section-subtitle">Direct, human-staffed services sourced from official directories, always accessible without an account.</p>
           </div>
-          <button id="logout-button" class="secondary-button">Sign out</button>
         </div>
-        <p id="responder-warning" class="info-banner dashboard-banner" hidden></p>
-        <div id="case-summary" class="summary-grid"></div>
-        <div class="case-table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Case</th>
-                <th>User Message</th>
-                <th>Status &amp; Rule</th>
-                <th>Responder Reply</th>
-                <th>Action</th>
-              </tr>
-            </thead>
-            <tbody id="case-table"></tbody>
-          </table>
+        <div id="resource-grid" class="resource-grid"></div>
+      </div>
+    </section>
+
+    <section id="responder-view" class="view view-responder" hidden>
+      <div class="view-inner">
+        <div id="login-panel" class="login-card">
+          <div class="card-heading">
+            <span class="status-dot"></span>
+            <span>Authorized Responder Portal</span>
+          </div>
+          <h1>Responder sign in</h1>
+          <p class="login-subtitle">Access flagged escalations, review user-submitted requests, and deliver supportive human replies.</p>
+
+          <div id="demo-credentials-box" class="demo-callout" hidden>
+            <div class="demo-callout-text">
+              <strong>Demo responder access</strong>
+              <span><code><span id="demo-email-text"></span></code> &middot; <code><span id="demo-password-text"></span></code></span>
+            </div>
+            <button id="fill-demo-button" class="secondary-button compact-button" type="button">Fill credentials</button>
+          </div>
+
+          <form id="login-form">
+            <div class="field-group">
+              <label for="responder-email">Responder email <span class="optional-label">(optional for demo)</span></label>
+              <input id="responder-email" type="email" autocomplete="email" placeholder="responder@mindroute.demo">
+            </div>
+            <div class="field-group">
+              <label for="password">Password</label>
+              <input id="password" type="password" autocomplete="current-password" placeholder="Enter responder password" required>
+            </div>
+            <button class="primary-button full-width" type="submit">Sign in to desk</button>
+          </form>
+          <p id="login-error" class="error" hidden></p>
+        </div>
+
+        <div id="dashboard" hidden>
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Triage &amp; follow-up</span>
+              <h1>Responder dashboard</h1>
+              <p class="section-subtitle">Monitor escalated safety reviews, update case status, and respond directly to users.</p>
+            </div>
+            <button id="logout-button" class="secondary-button">Sign out</button>
+          </div>
+          <p id="responder-warning" class="info-banner dashboard-banner" hidden></p>
+          <div id="case-summary" class="summary-grid"></div>
+          <div class="case-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Case</th>
+                  <th>User Message</th>
+                  <th>Status &amp; Rule</th>
+                  <th>Responder Reply</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="case-table"></tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
@@ -253,7 +274,7 @@
 
   <footer>
     <div class="footer-inner">
-      <span>MindRoute prototype · Non-clinical support &amp; SOP guidance</span>
+      <span>MindRoute &middot; Non-clinical support &amp; SOP guidance prototype</span>
       <span id="storage-status">Approved SOP references</span>
     </div>
   </footer>
