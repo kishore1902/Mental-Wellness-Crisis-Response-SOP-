@@ -1,0 +1,21 @@
+{
+  "verification_status": "unverified_placeholder",
+  "resources": [
+    {
+      "id": "india-emergency-112",
+      "name": "India Emergency Services",
+      "phone": "112",
+      "availability": "Verify current official availability",
+      "source": "Official Government of India sources required",
+      "last_verified": null
+    },
+    {
+      "id": "tele-manas-14416",
+      "name": "Tele-MANAS",
+      "phone": "14416",
+      "availability": "Verify current official availability",
+      "source": "Official Tele-MANAS sources required",
+      "last_verified": null
+    }
+  ]
+}
